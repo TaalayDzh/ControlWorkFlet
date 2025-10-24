@@ -1,0 +1,7 @@
+CREATE_PURCHASES_LIST = """
+    CREATE TABLE IF NOT EXISTS tasks (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        task TEXT NOT NULL,
+        completion INTEGER DEFAULT 0
+    )
+"""
